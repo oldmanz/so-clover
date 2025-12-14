@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>So Clover</title>
+</head>
+<body>
+    <form action="/{{ data['id'] }}" method="post">
+    <label for="word1">{{ data['cat1']['word1'] }} {{ data['cat1']['word2'] }}</label><br>
+    <input type="text" id="word1" name="word1" value=""><br>
+    <label for="word2">{{ data['cat2']['word1'] }} {{ data['cat2']['word2'] }}</label><br>
+    <input type="text" id="word2" name="word2" value=""><br>
+    <label for="word3">{{ data['cat3']['word1'] }} {{ data['cat3']['word2'] }}</label><br>
+    <input type="text" id="word3" name="word3" value=""><br>
+    <label for="word4">{{ data['cat4']['word1'] }} {{ data['cat4']['word2'] }}</label><br>
+    <input type="text" id="word4" name="word4" value=""><br>
+    <input type="submit" value="Submit">
+</form>
+</body>
+</html>
